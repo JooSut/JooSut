@@ -1,9 +1,9 @@
+# Joona Sutinen
 ## Hello there!
 <details>
   <summary>see answer here</summary>
   
 ## ~~General Kenobi!~~
-Wrong place for this joke...
 
 </details>
 
